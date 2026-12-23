@@ -1,0 +1,26 @@
+.table-scroll { overflow-x: auto; }
+
+.campus-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  background: #fff;
+  color: #1c2733;
+}
+
+.campus-table caption {
+  font-weight: bold;
+  padding: 8px;
+}
+
+.campus-table th,
+.campus-table td {
+  border: 1px solid #44546a;
+  padding: 10px;
+  text-align: center;
+}
+
+.campus-table thead th { background: #1f4975; color: #fff; }
+.campus-table tbody th { background: #eef3fa; }
+.campus-table td[rowspan] { background: #dce8f4; font-weight: bold; }
+.campus-table .break { background: #e2efda; font-weight: bold; }
